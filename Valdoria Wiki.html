@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Valdoria Wiki – The Free Chronicle of the Realm</title>
+<meta name="claude:search" content="A Wikipedia-style fantasy world wiki for a tabletop RPG campaign, set in the realm of Valdoria. Browse articles on places, people, factions, gods and history, each with an infobox, contents list and cross-links, and search or browse by category. Also described as a worldbuilding wiki, campaign codex or D&D lore site.">
+<style>
+:root{
+  --bg:#ffffff;--panel:#f8f9fa;--fg:#202122;--muted:#54595d;--link:#0645ad;--red:#ba0000;--border:#a2a9b1;--ibhead:#cedff2;--side:#f6f6f6;
+  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light dark;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#101418;--panel:#1a1f26;--fg:#e4e6e8;--muted:#a2a9b1;--link:#6aa9ff;--red:#ff7b7b;--border:#3a4350;--ibhead:#27415f;--side:#151a20}}
+:root[data-theme="dark"]{--bg:#101418;--panel:#1a1f26;--fg:#e4e6e8;--muted:#a2a9b1;--link:#6aa9ff;--red:#ff7b7b;--border:#3a4350;--ibhead:#27415f;--side:#151a20}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.6 "Segoe UI",system-ui,-apple-system,Helvetica,Arial,sans-serif}
+a{color:var(--link);text-decoration:none}a:hover{text-decoration:underline}a.red{color:var(--red)}
+header{display:flex;flex-wrap:wrap;align-items:center;gap:12px;padding:10px 16px;background:var(--side);border-bottom:1px solid var(--border)}
+.logo{font:700 22px Georgia,"Times New Roman",serif;color:var(--fg)}
+.logo small{display:block;font:11px "Segoe UI",system-ui,sans-serif;color:var(--muted);letter-spacing:.04em}
+.search{position:relative;flex:1;min-width:180px;max-width:420px;margin-left:auto}
+.search input{width:100%;padding:8px 10px;border:1px solid var(--border);border-radius:4px;background:var(--bg);color:var(--fg);font:inherit}
+#results{position:absolute;left:0;right:0;top:100%;background:var(--bg);border:1px solid var(--border);border-radius:0 0 4px 4px;z-index:5;display:none;max-height:300px;overflow:auto}
+#results a{display:block;padding:8px 10px;color:var(--fg);border-bottom:1px solid var(--border)}
+#results a:hover{background:var(--panel);text-decoration:none}
+#results small{color:var(--muted)}
+.wrap{display:grid;grid-template-columns:200px minmax(0,1fr);max-width:1100px;margin:0 auto}
+nav{padding:16px;font-size:14px}
+nav h4{margin:14px 0 6px;font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+nav ul{list-style:none;margin:0;padding:0}nav li{margin:3px 0}
+main{padding:18px 24px 40px;border-left:1px solid var(--border);min-height:70vh}
+h1{font:400 30px/1.25 Georgia,"Times New Roman",serif;margin:0 0 4px;padding-bottom:4px;border-bottom:1px solid var(--border)}
+h2{font:400 22px/1.3 Georgia,"Times New Roman",serif;margin:26px 0 8px;padding-bottom:3px;border-bottom:1px solid var(--border)}
+.sub{font-size:12.5px;color:var(--muted);margin:6px 0 14px}
+.infobox{float:right;width:280px;margin:0 0 14px 20px;border:1px solid var(--border);background:var(--panel);font-size:13px}
+.infobox .t{background:var(--ibhead);text-align:center;font-weight:700;padding:7px}
+.infobox .img{height:130px;display:flex;align-items:center;justify-content:center;font-size:54px;border-bottom:1px solid var(--border)}
+.infobox table{width:100%;border-collapse:collapse}.infobox th{text-align:left;vertical-align:top;padding:5px 8px;width:38%}.infobox td{padding:5px 8px}
+.toc{display:inline-block;border:1px solid var(--border);background:var(--panel);padding:8px 16px;margin:8px 0;font-size:13.5px}
+.toc b{display:block;text-align:center}.toc ol{margin:4px 0 0;padding-left:20px}
+.cats{margin-top:30px;border:1px solid var(--border);background:var(--panel);padding:8px 12px;font-size:13px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin:14px 0}
+.card{border:1px solid var(--border);background:var(--panel);padding:10px 14px}
+.card h3{margin:0 0 6px;font:700 15px "Segoe UI",system-ui,sans-serif;background:var(--ibhead);padding:5px 8px}
+footer{max-width:1100px;margin:0 auto;padding:14px 24px;font-size:12px;color:var(--muted);border-top:1px solid var(--border)}
+@media (max-width:760px){.wrap{grid-template-columns:1fr}main{border-left:0;padding:14px}nav{border-bottom:1px solid var(--border)}.infobox{float:none;width:100%;margin:0 0 14px}}
+</style>
+</head>
+<body>
+<header>
+  <a class="logo" href="#main-page">Valdoria Wiki<small>The free chronicle of the realm</small></a>
+  <div class="search"><input id="q" type="search" placeholder="Search the chronicle…" autocomplete="off" aria-label="Search"><div id="results"></div></div>
+</header>
+<div class="wrap">
+  <nav id="nav"></nav>
+  <main id="page"></main>
+</div>
+<footer>Text is available for the players of the Valdoria campaign. Some details may be rumour, propaganda or simply wrong.</footer>
+<script>
+/* EDIT HERE: add or change articles in the ARTICLES object. Ids use only lowercase letters, digits and hyphens.
+   Link to another article inside text with [[id]] or [[id|custom label]]. Categories: geography, people, factions, religion, history. */
+var CATS={geography:"Geography",people:"People",factions:"Factions",religion:"Gods & Religion",history:"History"};
+var ARTICLES={
+"valdoria":{title:"Valdoria",cat:"geography",icon:"🗺️",type:"Realm",info:{"Capital":"[[ashenhold]]","Government":"Elective monarchy","Population":"About 4 million","Languages":"Common, Elvish, Dwarvish","Calendar":"Years After the Sundering (AS)","Current ruler":"Queen Isolde II"},
+ lead:"**Valdoria** is a war-scarred realm of salt coasts, ember-lit mountains and drowned ruins, still recovering from the cataclysm known as [[the-sundering]]. Its crown is contested by great houses, guilds and [[order-of-the-ember|the Order of the Ember]].",
+ sections:[["Geography","Valdoria stretches from the frozen Teeth of Orn in the north to the [[sunless-coast]] in the south. Roads are unsafe after dark, and travellers rely on river barges and the old dwarven rail tunnels."],["Politics","The throne is held by an elected monarch, chosen by the Council of Nine Houses. Real power often lies with the guilds, who control trade, and with the temples of [[veyra]]."],["Peoples","Humans form the majority, alongside river elves, hill dwarves and a growing number of tieflings born in the years after the Sundering."],["Current events","Smugglers are raiding the northern roads, the Ember Order has closed three of its libraries, and strange tides have been reported off [[port-varrek]]."]],
+ see:["the-sundering","sunless-coast","order-of-the-ember"]},
+"sunless-coast":{title:"The Sunless Coast",cat:"geography",icon:"🌊",type:"Region",info:{"Realm":"[[valdoria]]","Climate":"Cold, foggy, storm-prone","Largest city":"[[port-varrek]]","Notable feature":"Permanent cloud bank"},
+ lead:"The **Sunless Coast** is the fog-bound southern shoreline of [[valdoria]], where a permanent cloud bank hides the sun for most of the year.",
+ sections:[["Geography","Cliffs, tidal caves and hidden coves line the coast. Lighthouses are maintained by the sailors’ guild and are sacred to [[veyra]]."],["History","Before [[the-sundering]] the coast was a bright wine-growing region. The fog arrived within a week of the disaster and never lifted."],["Dangers","Wrecking gangs, tide-wraiths and the occasional kraken make every voyage a gamble."]],
+ see:["port-varrek","veyra"]},
+"port-varrek":{title:"Port Varrek",cat:"geography",icon:"⚓",type:"Free port city",info:{"Region":"[[sunless-coast]]","Population":"About 60,000","Ruler":"Harbourmaster [[mara-voss|Mara Voss]]","Founded":"112 AS","Known for":"Smuggling, shipbuilding"},
+ lead:"**Port Varrek** is a lawless free port on the [[sunless-coast]], famed for its black-market auctions, crooked officials and the glow of its lantern-lit harbour.",
+ sections:[["Layout","The city climbs a steep hillside in three tiers: the Docks, the Lantern Quarter of inns and brokers, and the Heights, home to wealthy merchants."],["Government","Port Varrek has no crown. The Harbourmaster is elected by the ship-captains, and disputes are settled in the Tide Court."],["Notable places","The Drowned Bell tavern, the Salt Cathedral of [[veyra]], and the Lantern Market, open only at night."],["Rumours","It is said the harbour bell rings by itself before a storm, and that a vault beneath the Heights holds pre-Sundering treasure."]],
+ see:["mara-voss","sunless-coast"]},
+"mara-voss":{title:"Mara Voss",cat:"people",icon:"🧭",type:"Character",info:{"Race":"Human","Age":"47","Occupation":"Harbourmaster of [[port-varrek]]","Affiliation":"Sailors’ Guild","Status":"Alive"},
+ lead:"**Mara Voss** is the pragmatic, scar-faced Harbourmaster of [[port-varrek]], a former privateer who rules the docks with a mix of bargains and threats.",
+ sections:[["Appearance","Tall and weathered, with a silver-streaked braid and a brass compass she never lets out of reach."],["Biography","Born in the Lantern Quarter, Voss captained the privateer ship Gull’s Mercy before being elected Harbourmaster in 140 AS."],["Personality","Charming but ruthless. She keeps her word, but only once it is paid for."],["Relationships","She trades quietly with [[order-of-the-ember|the Order of the Ember]] and distrusts the temples of [[veyra]]."]],
+ see:["port-varrek","order-of-the-ember"]},
+"order-of-the-ember":{title:"Order of the Ember",cat:"factions",icon:"🔥",type:"Scholarly order",info:{"Founded":"3 AS","Headquarters":"[[ashenhold]]","Leader":"Archivist-General Corwin Hale","Motto":"“Keep the light.”","Goals":"Preserve knowledge lost in [[the-sundering]]"},
+ lead:"The **Order of the Ember** is a secretive society of scholars and battle-mages dedicated to preserving the knowledge that survived [[the-sundering]].",
+ sections:[["History","The Order was founded by survivors who rescued books from the burning libraries of the old capital."],["Structure","Members rise from Spark to Flame to Pyre. Only the Pyres may enter the Deep Archive."],["Activities","Collecting relics, hunting forbidden magic and quietly funding expeditions into the ruins."]],
+ see:["ashenhold","the-sundering"]},
+"ashenhold":{title:"Ashenhold",cat:"geography",icon:"🏰",type:"Capital city",info:{"Realm":"[[valdoria]]","Population":"About 120,000","Ruler":"Queen Isolde II","Founded":"1 AS","Known for":"The Ember Citadel"},
+ lead:"**Ashenhold** is the capital of [[valdoria]], rebuilt from the ashes of the old capital and crowned by the Ember Citadel.",
+ sections:[["Overview","A city of black stone and red banners, with the Citadel visible for miles."],["Districts","The Cinder Ward (craftsmen), the Crown Ward (nobility) and the Undercroft (tunnels, markets and secrets)."]],
+ see:["valdoria","order-of-the-ember"]},
+"veyra":{title:"Veyra, the Tidemother",cat:"religion",icon:"🐚",type:"Deity",info:{"Titles":"Tidemother, Lady of Lanterns","Domains":"Sea, Tempest, Protection","Symbol":"A lantern within a spiral shell","Worshippers":"Sailors, fishers, coastal folk","Holy day":"The first storm of autumn"},
+ lead:"**Veyra, the Tidemother** is the goddess of the sea and the protector of sailors, worshipped across the [[sunless-coast]] with lanterns set adrift on the water.",
+ sections:[["Myths","Legend says Veyra lit the first lighthouse with her own heartfire, guiding the lost to shore."],["Worship","Her priests keep lighthouses and sing storm-hymns. Sailors leave a coin in the sea before every voyage."],["In the campaign","Her faith is the strongest in [[port-varrek]], where the Salt Cathedral stands."]],
+ see:["sunless-coast","port-varrek"]},
+"the-sundering":{title:"The Sundering",cat:"history",icon:"⚡",type:"Cataclysm",info:{"Date":"Year 0 AS","Location":"Old capital of [[valdoria]]","Cause":"Unknown (disputed)","Outcome":"Fall of the old empire","Casualties":"Hundreds of thousands"},
+ lead:"**The Sundering** was the magical cataclysm that destroyed the old empire and ended the previous age, and from which the calendar of [[valdoria]] begins.",
+ sections:[["Background","In its final century the empire grew dependent on a vast arcane engine known as the Heartforge."],["Events","On the longest night, the Heartforge failed. A wave of fire and wild magic swept the capital within hours."],["Aftermath","Survivors fled across the realm, founding [[ashenhold]] and the [[order-of-the-ember|Order of the Ember]]."],["Disputed accounts","Some claim sabotage, others a divine punishment. The truth remains unknown."]],
+ see:["valdoria","order-of-the-ember"]}
+};
+var $=function(s){return document.querySelector(s)};
+function esc(s){return s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;")}
+function lk(id,l){var a=ARTICLES[id];return '<a href="#'+id+'"'+(a?'':' class="red"')+'>'+(l||(a?a.title:id))+'</a>'}
+function fmt(s){return esc(s).replace(/\*\*([^*]+)\*\*/g,"<b>$1</b>").replace(/\[\[([a-z0-9-]+)(?:\|([^\]]+))?\]\]/g,function(m,id,l){return lk(id,l)})}
+function nav(){
+  var h='<h4>Navigation</h4><ul><li><a href="#main-page">Main page</a></li><li><a href="#category-all">All articles</a></li></ul><h4>Categories</h4><ul>';
+  for(var c in CATS)h+='<li><a href="#category-'+c+'">'+CATS[c]+'</a></li>';
+  $("#nav").innerHTML=h+'</ul>';
+}
+function listing(ids){return '<ul>'+ids.map(function(i){return '<li>'+lk(i)+' <small style="color:var(--muted)">– '+esc(ARTICLES[i].type)+'</small></li>'}).join('')+'</ul>'}
+function home(){
+  var ids=Object.keys(ARTICLES),feat=ARTICLES[ids[ids.length-1]],fid=ids[ids.length-1];
+  var h='<h1>Welcome to the Valdoria Wiki</h1><p class="sub">The free chronicle of the realm, with '+ids.length+' articles and counting.</p>';
+  h+='<p>Valdoria is a realm of salt coasts, ember-lit mountains and drowned ruins, still scarred by [[the-sundering]]. This wiki collects what is known (and rumoured) about its places, people and powers.</p>'.replace(/\[\[([a-z0-9-]+)\]\]/g,function(m,id){return lk(id)});
+  h+='<div class="grid"><div class="card"><h3>Featured article</h3><p><b>'+lk(fid)+'</b><br>'+fmt(feat.lead)+'</p></div>';
+  h+='<div class="card"><h3>Did you know…</h3><ul><li>…that the harbour bell of '+lk('port-varrek')+' rings by itself before a storm?</li><li>…that the '+lk('sunless-coast')+' has not seen the sun since the Sundering?</li><li>…that '+lk('mara-voss')+' never lets go of her brass compass?</li></ul></div></div>';
+  h+='<h2>Explore by category</h2><div class="grid">';
+  for(var c in CATS){var m=ids.filter(function(i){return ARTICLES[i].cat===c});h+='<div class="card"><h3>'+CATS[c]+'</h3>'+listing(m)+'</div>'}
+  return h+'</div>';
+}
+function article(id){
+  var a=ARTICLES[id],h='<h1>'+esc(a.title)+'</h1><p class="sub">From the Valdoria Wiki, the free chronicle of the realm</p>';
+  h+='<div class="infobox"><div class="t">'+esc(a.title)+'</div><div class="img">'+a.icon+'</div><table><tr><th>Type</th><td>'+esc(a.type)+'</td></tr>';
+  for(var k in a.info)h+='<tr><th>'+esc(k)+'</th><td>'+fmt(a.info[k])+'</td></tr>';
+  h+='</table></div><p>'+fmt(a.lead)+'</p>';
+  if(a.sections.length>2){h+='<div class="toc"><b>Contents</b><ol>'+a.sections.map(function(s,i){return '<li><a href="#" data-sec="s'+i+'">'+esc(s[0])+'</a></li>'}).join('')+'</ol></div>'}
+  a.sections.forEach(function(s,i){h+='<h2 id="s'+i+'">'+esc(s[0])+'</h2><p>'+fmt(s[1])+'</p>'});
+  if(a.see&&a.see.length)h+='<h2>See also</h2><ul>'+a.see.map(function(i){return '<li>'+lk(i)+'</li>'}).join('')+'</ul>';
+  return h+'<div class="cats"><b>Category:</b> <a href="#category-'+a.cat+'">'+CATS[a.cat]+'</a></div>';
+}
+function route(){
+  var id=(location.hash||"#main-page").slice(1),h,t="Valdoria Wiki";
+  if(id==="main-page")h=home();
+  else if(id.indexOf("category-")===0){var c=id.slice(9),ids=Object.keys(ARTICLES).filter(function(i){return c==="all"||ARTICLES[i].cat===c});h='<h1>'+(c==="all"?"All articles":(CATS[c]||"Category"))+'</h1>'+listing(ids);t=c}
+  else if(ARTICLES[id]){h=article(id);t=ARTICLES[id].title+" – Valdoria Wiki"}
+  else h='<h1>Article not found</h1><p>There is no article named “'+esc(id)+'” yet. Use the search box or return to the <a href="#main-page">main page</a>.</p>';
+  $("#page").innerHTML=h;document.title=t;window.scrollTo(0,0);$("#results").style.display="none";
+}
+$("#page").addEventListener("click",function(e){var s=e.target.closest("[data-sec]");if(s){e.preventDefault();document.getElementById(s.getAttribute("data-sec")).scrollIntoView({behavior:"smooth"})}});
+function find(q){q=q.toLowerCase().trim();if(!q)return[];return Object.keys(ARTICLES).filter(function(i){var a=ARTICLES[i];return (a.title+" "+a.type+" "+a.lead).toLowerCase().indexOf(q)>-1})}
+var qi=$("#q"),rs=$("#results");
+qi.addEventListener("input",function(){var m=find(qi.value);rs.innerHTML=m.length?m.map(function(i){return '<a href="#'+i+'">'+esc(ARTICLES[i].title)+' <small>– '+esc(ARTICLES[i].type)+'</small></a>'}).join(''):'<a href="#" onclick="return false">No matches</a>';rs.style.display=qi.value.trim()?"block":"none"});
+qi.addEventListener("keydown",function(e){if(e.key==="Enter"){var m=find(qi.value);if(m.length){location.hash=m[0];qi.value=""}}});
+document.addEventListener("click",function(e){if(!e.target.closest(".search"))rs.style.display="none"});
+window.addEventListener("hashchange",route);nav();route();
+</script>
+</body>
+</html>
