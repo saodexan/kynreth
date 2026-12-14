@@ -5,22 +5,36 @@
 <title>Kynreth — Bibliothèque du savoir</title>
 <meta name="claude:search" content="Wiki en français de l’univers de jeu de rôle Kynreth, pour les joueurs. On y explore l’histoire, les peuples, les lieux, la magie et les résumés de sessions, avec un menu et une recherche. Style parchemin, comme une encyclopédie fantasy.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=EB+Garamond:ital,wght@0,400;0,600;1,400&display=swap">
 <style>
-:root{--bg:#f6f1e4;--fg:#2b261c;--card:#ece4cf;--line:#c9ba94;--acc:#7a4f12;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#17140f;--fg:#e9e2d0;--card:#221e16;--line:#453c2a;--acc:#d9b56c;color-scheme:dark}}
-:root[data-theme=dark]{--bg:#17140f;--fg:#e9e2d0;--card:#221e16;--line:#453c2a;--acc:#d9b56c;color-scheme:dark}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 Georgia,serif;display:flex;flex-wrap:wrap}
-nav{width:230px;padding:16px;border-right:1px solid var(--line)}nav a{display:block}summary{font-weight:bold;cursor:pointer;margin-top:8px}
-input{width:100%;padding:6px;margin-bottom:8px;background:var(--card);color:var(--fg);border:1px solid var(--line);font:inherit}
-main{flex:1;min-width:min(100%,320px);max-width:900px;padding:20px 28px}a{color:var(--acc)}h1{border-bottom:2px solid var(--acc)}h2{border-bottom:1px solid var(--line)}
-section{display:none;overflow-x:auto}section.on{display:flow-root}table{border-collapse:collapse}td,th{border:1px solid var(--line);padding:4px 8px;text-align:left;vertical-align:top}
-aside{background:var(--card);border:1px solid var(--line);padding:10px 14px;margin:12px 0}aside.infobox{float:right;width:300px;margin:0 0 12px 20px;font-size:14px}aside.infobox thead{display:none}
-.compass{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;text-align:center;max-width:420px}.compass span:not(:empty){background:var(--card);border:1px solid var(--line);padding:8px}
-@media(max-width:700px){nav{width:100%;border:0;border-bottom:1px solid var(--line);max-height:40vh;overflow:auto}aside.infobox{float:none;width:auto;margin:12px 0}}
+:root{--bg:#2a1d14;--page:#f3e6c4;--fg:#2e2013;--card:#e6d3a3;--line:#b08d4f;--red:#7d1a12;--gold:#e3bd68;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0f0b08;--page:#221a12;--fg:#eadfc4;--card:#33261a;--line:#7a6034;--red:#e0795f;--gold:#e3bd68;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#0f0b08;--page:#221a12;--fg:#eadfc4;--card:#33261a;--line:#7a6034;--red:#e0795f;--gold:#e3bd68;color-scheme:dark}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:18px/1.55 "EB Garamond",Georgia,serif}
+header{background:linear-gradient(#8c2317,#4d0d08);color:var(--gold);text-align:center;padding:18px 12px;border-bottom:4px double var(--gold)}
+header a{color:inherit;text-decoration:none;font:800 clamp(30px,7vw,52px)/1.1 Cinzel,Georgia,serif;letter-spacing:.12em}header p{margin:4px 0 0;font-style:italic}
+.wrap{display:flex;flex-wrap:wrap;max-width:1200px;margin:auto;align-items:flex-start;gap:16px;padding:16px}
+nav{width:230px;padding:12px;background:var(--card);color:var(--fg);border:2px solid var(--line);border-radius:4px}nav a{display:block;padding:1px 6px}nav a.cur{background:#7d1a12;color:#fbeec9}
+summary{font:600 14px Cinzel,Georgia,serif;color:var(--red);cursor:pointer;margin-top:10px;border-bottom:1px solid var(--line)}
+input,button{width:100%;padding:6px;margin-bottom:8px;background:var(--page);color:var(--fg);border:1px solid var(--line);font:inherit}button{cursor:pointer}
+main{flex:1;min-width:min(100%,320px);background:var(--page);background-image:radial-gradient(ellipse at center,transparent 55%,rgba(110,70,20,.22));padding:20px 32px 32px;border:2px solid var(--line);box-shadow:0 0 0 5px var(--bg),0 0 0 7px var(--line),0 10px 30px #0008}
+a{color:var(--red)}h1,h2,h3{font-family:Cinzel,Georgia,serif;color:var(--red);line-height:1.25}
+h1{border-bottom:3px double var(--line)}h2{border-bottom:2px solid var(--line)}h2::before{content:"◆ ";font-size:.6em;color:var(--line)}
+section{display:none;overflow-x:auto}section.on{display:flow-root}
+table{border-collapse:collapse}td,th{border:1px solid var(--line);padding:4px 10px;text-align:left;vertical-align:top}th{background:#7d1a12;color:#fbeec9}tr:nth-child(even) td{background:rgba(176,141,79,.18)}
+aside{background:var(--card);border:2px solid var(--line);border-left:6px solid var(--red);padding:10px 14px;margin:12px 0}
+aside.infobox{float:right;width:300px;margin:0 0 14px 22px;padding:0;border:2px solid var(--red);font-size:15px}
+aside.infobox>strong{display:block;background:#7d1a12;color:#fbeec9;text-align:center;font:600 17px Cinzel,Georgia,serif;padding:8px}
+aside.infobox table{width:100%}aside.infobox thead{display:none}
+.toc{display:inline-block;background:var(--card);border:1px solid var(--line);padding:8px 18px;font-size:16px}.toc b{font-family:Cinzel,Georgia,serif}.toc a{display:block;cursor:pointer;text-decoration:underline}
+.compass{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;text-align:center;max-width:420px}.compass span:not(:empty){background:var(--card);border:2px solid var(--line);padding:8px}
+footer{color:var(--gold);text-align:center;font-style:italic;padding:8px 8px 20px}
+@media(max-width:700px){.wrap{padding:8px}nav{width:100%;max-height:38vh;overflow:auto}main{padding:14px}aside.infobox{float:none;width:auto;margin:12px 0}}
 </style>
 </head>
 <body>
-<nav><input id="q" type="search" placeholder="Rechercher…" aria-label="Rechercher"><a href="#accueil"><b>Accueil</b></a><details open><summary>Aventure</summary><a href="#journal-des-sessions">Journal des sessions</a><a href="#session-0">Session 0</a><a href="#sirius">Sirius</a></details><details open><summary>Histoire</summary><a href="#chronologie">Chronologie</a><a href="#edervill">Edervill</a><a href="#la-fracture">La Fracture</a><a href="#sylass-kaerth">Sylass Kaerth</a><a href="#zhaer-thuum">Zhaer'thuum</a></details><details open><summary>Magie</summary><a href="#cristaux-mauves">Cristaux mauves</a><a href="#les-anciens-dieux">Les Anciens Dieux</a><a href="#les-entites">Les Entités</a><a href="#les-failles-de-la-trame">Les Failles de la Trame</a><a href="#les-flux-energetiques">Les Flux énergétiques</a></details><details open><summary>Monde</summary><a href="#baie-de-l-aerolithe">Baie de l'Aérolithe</a><a href="#basses-terres-de-l-ouest">Basses Terres de l'Ouest</a><a href="#couronne-blanche">Couronne Blanche</a><a href="#elyndra">Elyndra</a><a href="#ile-de-l-arbre-gris">Île de l'Arbre Gris</a><a href="#isyraeth">Isyraeth</a><a href="#kor-thyraem">Kôr'Thyraem</a><a href="#kynreth">Kynreth</a><a href="#plateaux-brulants">Plateaux Brûlants</a><a href="#sylvael-theryn">Sylvael'Theryn</a><a href="#thaliel-theryn">Thaliel'Theryn</a><a href="#xyra-nhaleth">Xyra'Nhaleth</a></details><details open><summary>Peuples</summary><a href="#aelythra">Aelythra</a><a href="#elyorims">Elyorims</a><a href="#kormeyr">Kôrmeyr</a><a href="#yulthir">Yulthir</a><a href="#zhaeryn">Zhaeryn</a></details><details open><summary>Règles</summary><a href="#bonus-raciaux">Bonus raciaux</a></details></nav><main><section id="p-accueil"><h1>⚔️ Kynreth — Bibliothèque du savoir</h1>
+<header><a href="#accueil">KYNRETH</a><p>Bibliothèque du savoir du Nouveau Monde</p></header>
+<div class="wrap"><nav><input id="q" type="search" placeholder="Rechercher…" aria-label="Rechercher"><button id="r" type="button">🎲 Page au hasard</button><a href="#accueil"><b>Accueil</b></a><details open><summary>Aventure</summary><a href="#journal-des-sessions">Journal des sessions</a><a href="#session-0">Session 0</a><a href="#sirius">Sirius</a></details><details open><summary>Histoire</summary><a href="#chronologie">Chronologie</a><a href="#edervill">Edervill</a><a href="#la-fracture">La Fracture</a><a href="#sylass-kaerth">Sylass Kaerth</a><a href="#zhaer-thuum">Zhaer'thuum</a></details><details open><summary>Magie</summary><a href="#cristaux-mauves">Cristaux mauves</a><a href="#les-anciens-dieux">Les Anciens Dieux</a><a href="#les-entites">Les Entités</a><a href="#les-failles-de-la-trame">Les Failles de la Trame</a><a href="#les-flux-energetiques">Les Flux énergétiques</a></details><details open><summary>Monde</summary><a href="#baie-de-l-aerolithe">Baie de l'Aérolithe</a><a href="#basses-terres-de-l-ouest">Basses Terres de l'Ouest</a><a href="#couronne-blanche">Couronne Blanche</a><a href="#elyndra">Elyndra</a><a href="#ile-de-l-arbre-gris">Île de l'Arbre Gris</a><a href="#isyraeth">Isyraeth</a><a href="#kor-thyraem">Kôr'Thyraem</a><a href="#kynreth">Kynreth</a><a href="#plateaux-brulants">Plateaux Brûlants</a><a href="#sylvael-theryn">Sylvael'Theryn</a><a href="#thaliel-theryn">Thaliel'Theryn</a><a href="#xyra-nhaleth">Xyra'Nhaleth</a></details><details open><summary>Peuples</summary><a href="#aelythra">Aelythra</a><a href="#elyorims">Elyorims</a><a href="#kormeyr">Kôrmeyr</a><a href="#yulthir">Yulthir</a><a href="#zhaeryn">Zhaeryn</a></details><details open><summary>Règles</summary><a href="#bonus-raciaux">Bonus raciaux</a></details></nav><main><section id="p-accueil"><h1>⚔️ Kynreth — Bibliothèque du savoir</h1>
 <aside class="quote"><strong>Le Nouveau Monde</strong><p>Plus de 1600 ans après <a href="#la-fracture">La Fracture</a>, une presque stabilité est revenue. C'est à vous, héros de Kynreth, d'amener une lueur d'espoir dans ce monde déchiré.</p></aside>
 
 <aside class="tip"><strong>Pour commencer</strong><p>Lis dans l'ordre : <a href="#edervill">Edervill</a> → <a href="#la-fracture">La Fracture</a> → <a href="#kynreth">Kynreth</a> → <a href="#elyorims">Elyorims</a>.</p></aside>
@@ -956,13 +970,18 @@ aside{background:var(--card);border:1px solid var(--line);padding:10px 14px;marg
 <p>Tempêtes, ouragans, raz-de-marée, éruptions, maladies et conditions extrêmes frappèrent le continent. Les peuples mirent leurs conflits de côté. Quelques années plus tard, les colonies encore debout se comptaient sur les doigts des deux mains, souvent dans des cavernes.</p>
 <p>L'énergie du monde était déréglée : certains développaient d'étranges symptômes, parfois mortels. Seuls les elfes semblaient résister.</p>
 <h2>La réponse</h2>
-<p>Un conseil elfique, le <strong>conseil des Elyorims</strong>, comprit que les symptômes et le climat empiraient vers les extrémités du continent, et que la zone la plus stable était près de l'épicentre. Il se sépara en quatre groupes pour explorer les quatre extrémités. Voir <a href="#elyorims">Elyorims</a>.</p></section></main>
+<p>Un conseil elfique, le <strong>conseil des Elyorims</strong>, comprit que les symptômes et le climat empiraient vers les extrémités du continent, et que la zone la plus stable était près de l'épicentre. Il se sépara en quatre groupes pour explorer les quatre extrémités. Voir <a href="#elyorims">Elyorims</a>.</p></section></main></div>
+<footer>Archives à l’usage des héros de Kynreth</footer>
 <script>
 const S=[...document.querySelectorAll('section')];
 function show(){const s=document.getElementById('p-'+location.hash.slice(1))||document.getElementById('p-accueil');S.forEach(x=>x.classList.toggle('on',x===s));scrollTo(0,0)}
 addEventListener('hashchange',show);show();
 const n=t=>t.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
 q.oninput=()=>{const v=n(q.value);document.querySelectorAll('nav details a').forEach(a=>{const s=document.getElementById('p-'+a.hash.slice(1));a.style.display=n(s.textContent).includes(v)?'':'none'})};
+S.forEach(s=>{const h=[...s.querySelectorAll('h2')];if(h.length<2)return;const d=document.createElement('div');d.className='toc';d.innerHTML='<b>Sommaire</b>';h.forEach((x,i)=>{const a=document.createElement('a');a.textContent=(i+1)+'. '+x.textContent;a.tabIndex=0;a.onclick=()=>x.scrollIntoView({behavior:'smooth'});d.appendChild(a)});h[0].before(d)});
+const mark=()=>document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('cur',a.hash===(location.hash||'#accueil')));
+addEventListener('hashchange',mark);mark();
+r.onclick=()=>{location.hash=S[Math.random()*S.length|0].id.slice(2)};
 </script>
 </body>
 </html>
