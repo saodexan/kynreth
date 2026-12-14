@@ -1,0 +1,968 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Kynreth — Bibliothèque du savoir</title>
+<meta name="claude:search" content="Wiki en français de l’univers de jeu de rôle Kynreth, pour les joueurs. On y explore l’histoire, les peuples, les lieux, la magie et les résumés de sessions, avec un menu et une recherche. Style parchemin, comme une encyclopédie fantasy.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#f6f1e4;--fg:#2b261c;--card:#ece4cf;--line:#c9ba94;--acc:#7a4f12;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#17140f;--fg:#e9e2d0;--card:#221e16;--line:#453c2a;--acc:#d9b56c;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#17140f;--fg:#e9e2d0;--card:#221e16;--line:#453c2a;--acc:#d9b56c;color-scheme:dark}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 Georgia,serif;display:flex;flex-wrap:wrap}
+nav{width:230px;padding:16px;border-right:1px solid var(--line)}nav a{display:block}summary{font-weight:bold;cursor:pointer;margin-top:8px}
+input{width:100%;padding:6px;margin-bottom:8px;background:var(--card);color:var(--fg);border:1px solid var(--line);font:inherit}
+main{flex:1;min-width:min(100%,320px);max-width:900px;padding:20px 28px}a{color:var(--acc)}h1{border-bottom:2px solid var(--acc)}h2{border-bottom:1px solid var(--line)}
+section{display:none;overflow-x:auto}section.on{display:flow-root}table{border-collapse:collapse}td,th{border:1px solid var(--line);padding:4px 8px;text-align:left;vertical-align:top}
+aside{background:var(--card);border:1px solid var(--line);padding:10px 14px;margin:12px 0}aside.infobox{float:right;width:300px;margin:0 0 12px 20px;font-size:14px}aside.infobox thead{display:none}
+.compass{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;text-align:center;max-width:420px}.compass span:not(:empty){background:var(--card);border:1px solid var(--line);padding:8px}
+@media(max-width:700px){nav{width:100%;border:0;border-bottom:1px solid var(--line);max-height:40vh;overflow:auto}aside.infobox{float:none;width:auto;margin:12px 0}}
+</style>
+</head>
+<body>
+<nav><input id="q" type="search" placeholder="Rechercher…" aria-label="Rechercher"><a href="#accueil"><b>Accueil</b></a><details open><summary>Aventure</summary><a href="#journal-des-sessions">Journal des sessions</a><a href="#session-0">Session 0</a><a href="#sirius">Sirius</a></details><details open><summary>Histoire</summary><a href="#chronologie">Chronologie</a><a href="#edervill">Edervill</a><a href="#la-fracture">La Fracture</a><a href="#sylass-kaerth">Sylass Kaerth</a><a href="#zhaer-thuum">Zhaer'thuum</a></details><details open><summary>Magie</summary><a href="#cristaux-mauves">Cristaux mauves</a><a href="#les-anciens-dieux">Les Anciens Dieux</a><a href="#les-entites">Les Entités</a><a href="#les-failles-de-la-trame">Les Failles de la Trame</a><a href="#les-flux-energetiques">Les Flux énergétiques</a></details><details open><summary>Monde</summary><a href="#baie-de-l-aerolithe">Baie de l'Aérolithe</a><a href="#basses-terres-de-l-ouest">Basses Terres de l'Ouest</a><a href="#couronne-blanche">Couronne Blanche</a><a href="#elyndra">Elyndra</a><a href="#ile-de-l-arbre-gris">Île de l'Arbre Gris</a><a href="#isyraeth">Isyraeth</a><a href="#kor-thyraem">Kôr'Thyraem</a><a href="#kynreth">Kynreth</a><a href="#plateaux-brulants">Plateaux Brûlants</a><a href="#sylvael-theryn">Sylvael'Theryn</a><a href="#thaliel-theryn">Thaliel'Theryn</a><a href="#xyra-nhaleth">Xyra'Nhaleth</a></details><details open><summary>Peuples</summary><a href="#aelythra">Aelythra</a><a href="#elyorims">Elyorims</a><a href="#kormeyr">Kôrmeyr</a><a href="#yulthir">Yulthir</a><a href="#zhaeryn">Zhaeryn</a></details><details open><summary>Règles</summary><a href="#bonus-raciaux">Bonus raciaux</a></details></nav><main><section id="p-accueil"><h1>⚔️ Kynreth — Bibliothèque du savoir</h1>
+<aside class="quote"><strong>Le Nouveau Monde</strong><p>Plus de 1600 ans après <a href="#la-fracture">La Fracture</a>, une presque stabilité est revenue. C'est à vous, héros de Kynreth, d'amener une lueur d'espoir dans ce monde déchiré.</p></aside>
+
+<aside class="tip"><strong>Pour commencer</strong><p>Lis dans l'ordre : <a href="#edervill">Edervill</a> → <a href="#la-fracture">La Fracture</a> → <a href="#kynreth">Kynreth</a> → <a href="#elyorims">Elyorims</a>.</p></aside>
+
+<h2>🌍 Le monde</h2>
+<p><a href="#kynreth">Kynreth</a> · <a href="#elyndra">Elyndra</a> · <a href="#couronne-blanche">Couronne Blanche</a> · <a href="#basses-terres-de-l-ouest">Basses Terres de l'Ouest</a> · <a href="#plateaux-brulants">Plateaux Brûlants</a> · <a href="#baie-de-l-aerolithe">Baie de l'Aérolithe</a> · <a href="#ile-de-l-arbre-gris">Île de l'Arbre Gris</a></p>
+<h2>📜 Histoire</h2>
+<p><a href="#chronologie">Chronologie</a> · <a href="#edervill">Edervill</a> · <a href="#zhaer-thuum">Zhaer'thuum</a> · <a href="#sylass-kaerth">Sylass Kaerth</a> · <a href="#la-fracture">La Fracture</a></p>
+<h2>🧝 Peuples</h2>
+<p><a href="#elyorims">Elyorims</a> : <a href="#yulthir">Yulthir</a> ❄️ · <a href="#zhaeryn">Zhaeryn</a> ☠️ · <a href="#kormeyr">Kôrmeyr</a> 🔥 · <a href="#aelythra">Aelythra</a> ✨</p>
+<h2>✨ Magie et croyances</h2>
+<p><a href="#les-flux-energetiques">Les Flux énergétiques</a> · <a href="#les-entites">Les Entités</a> · <a href="#les-failles-de-la-trame">Les Failles de la Trame</a> · <a href="#les-anciens-dieux">Les Anciens Dieux</a></p>
+<h2>🎲 Aventure</h2>
+<p><a href="#journal-des-sessions">Journal des sessions</a> · <a href="#sirius">Sirius</a> · <a href="#bonus-raciaux">Bonus raciaux</a></p></section><section id="p-journal-des-sessions"><h1>Journal des sessions</h1>
+<table>
+<thead>
+<tr>
+<th>Session</th>
+<th>Résumé</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="#session-0">Session 0</a></td>
+<td>Cinq aventuriers, une cabane, une embuscade et un certain <a href="#sirius">Sirius</a></td>
+</tr>
+</tbody>
+</table></section><section id="p-session-0"><h1>Session 0 — Le commencement</h1>
+<h2>Rencontre en forêt</h2>
+<p>Les aventuriers, qui ne se connaissent pas encore, convergent vers une cabane abandonnée dans les forêts à l'ouest d'<a href="#elyndra">Elyndra</a>. Dans une forêt corrompue par <a href="#les-entites">Vroth</a>, ils affrontent un <strong>Charognard</strong> accompagné de larves.</p>
+<h2>La cabane</h2>
+<p>Au bout d'un ancien sentier envahi par la végétation : une vieille cabane de bois aux fenêtres barricadées.</p>
+<h2>L'embuscade</h2>
+<p>L'un des invités repart à cheval. Un cri retentit, et le cheval revient avec son cavalier mort, criblé de flèches. Des mercenaires attaquent.</p>
+<h2>L'arrivée de Sirius</h2>
+<p>À la fin du combat, une détonation lumineuse retentit, puis <a href="#sirius">Sirius</a> apparaît. C'est lui qui a envoyé les invitations.</p>
+<h2>La mission</h2>
+<p>Empêcher <a href="#kynreth">Kynreth</a> de courir à sa chute, en commençant par découvrir et refermer <a href="#les-failles-de-la-trame">Les Failles de la Trame</a>.</p>
+<p>Retour : <a href="#journal-des-sessions">Journal des sessions</a></p></section><section id="p-sirius"><aside class="infobox"><strong>Sirius</strong><table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Apparence</strong></td>
+<td>Vieil homme</td>
+</tr>
+<tr>
+<td><strong>Signe</strong></td>
+<td>Un œil blanc barré d'une cicatrice verticale</td>
+</tr>
+<tr>
+<td><strong>Porte</strong></td>
+<td>Cape brune, pendentif à pierre émeraude, torche</td>
+</tr>
+<tr>
+<td><strong>Apparu</strong></td>
+<td><a href="#session-0">Session 0</a></td>
+</tr>
+</tbody>
+</table></aside>
+
+<h1>Sirius</h1>
+<p>Vieil homme vêtu simplement, à l'assurance déconcertante, comme si les dangers de la forêt ne le menaçaient pas. Il a réuni les cinq aventuriers et leur demande de s'occuper des <a href="#les-failles-de-la-trame">failles</a>.</p>
+<aside class="question"><strong>Zones d'ombre</strong><p>Il semble en savoir bien plus qu'il ne le dit. Pourquoi avoir choisi précisément ces cinq personnes ?</p></aside></section><section id="p-plateaux-brulants"><aside class="infobox"><strong>Plateaux Brûlants</strong><table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Région</strong></td>
+<td>Extrême sud</td>
+</tr>
+<tr>
+<td><strong>Peuple voisin</strong></td>
+<td><a href="#kormeyr">Kôrmeyr</a></td>
+</tr>
+</tbody>
+</table></aside>
+
+<h1>Plateaux Brûlants</h1>
+<p>La foudre y tombe en grande quantité. Les <a href="#kormeyr">Kôrmeyr</a>, établis dans le désert juste au nord, la canalisent pour charger de gros <a href="#cristaux-mauves">Cristaux mauves</a>.</p></section><section id="p-elyndra"><aside class="infobox"><strong>Elyndra</strong><table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Type</strong></td>
+<td>Cité centrale</td>
+</tr>
+<tr>
+<td><strong>Situation</strong></td>
+<td>Autour du cratère de <a href="#la-fracture">La Fracture</a></td>
+</tr>
+<tr>
+<td><strong>Gouvernance</strong></td>
+<td>Les quatre nations <a href="#elyorims">Elyorims</a>, à tour de rôle</td>
+</tr>
+</tbody>
+</table></aside>
+
+<h1>Elyndra</h1>
+<p>Avant la catastrophe, Élyndra était la grande cité elfique d'où partit la vague d'énergie de <a href="#la-fracture">La Fracture</a>. La cité a été détruite, laissant un cratère de plus de 5 kilomètres de diamètre.</p>
+<p>En son centre, un rayon d'énergie flamboyant monte du fond du gouffre et perce les nuages. Dans les abysses, quatre rayons venus des quatre points cardinaux convergent vers le centre.</p>
+<p>Une nouvelle cité s'est érigée tout autour du cratère. Les quatre nations y gouvernent chacune leur tour, afin de gérer l'afflux énergétique dominant durant une saison entière.</p>
+<h2>Fêtes d'arrivée</h2>
+<table>
+<thead>
+<tr>
+<th>Nation</th>
+<th>Célébration</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="#yulthir">Yulthir</a></td>
+<td>Le Grand Bal de Glace</td>
+</tr>
+<tr>
+<td><a href="#zhaeryn">Zhaeryn</a></td>
+<td>La célébration des défunts</td>
+</tr>
+<tr>
+<td><a href="#kormeyr">Kôrmeyr</a></td>
+<td>Une fête mouvementée ; tournoi avant leur départ</td>
+</tr>
+<tr>
+<td><a href="#aelythra">Aelythra</a></td>
+<td>La grande foire marchande et son banquet</td>
+</tr>
+</tbody>
+</table></section><section id="p-baie-de-l-aerolithe"><aside class="infobox"><strong>Baie de l'Aérolithe</strong><table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Région</strong></td>
+<td>Est</td>
+</tr>
+<tr>
+<td><strong>Cités</strong></td>
+<td><a href="#sylvael-theryn">Sylvael'Theryn</a>, <a href="#thaliel-theryn">Thaliel'Theryn</a></td>
+</tr>
+</tbody>
+</table></aside>
+
+<h1>Baie de l'Aérolithe</h1>
+<p>Les deux cités des <a href="#aelythra">Aelythra</a> se trouvent au nord et au sud de son embouchure. La végétation y est la plus dense de <a href="#kynreth">Kynreth</a>.</p></section><section id="p-ile-de-l-arbre-gris"><aside class="infobox"><strong>Île de l'Arbre Gris</strong><table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Région</strong></td>
+<td>Est</td>
+</tr>
+<tr>
+<td><strong>Lié à</strong></td>
+<td><a href="#les-entites">Elyr</a></td>
+</tr>
+</tbody>
+</table></aside>
+
+<h1>Île de l'Arbre Gris</h1>
+<p>Chaque année, quand l'emprise d'Elyr est la plus faible, les <a href="#aelythra">Aelythra</a> y mènent une expédition pour un rituel secret. Seule une poignée de nobles est conviée, et les deux souverains y vont en alternance d'année en année.</p></section><section id="p-couronne-blanche"><aside class="infobox"><strong>Couronne Blanche</strong><table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Région</strong></td>
+<td>Nord</td>
+</tr>
+<tr>
+<td><strong>Cité voisine</strong></td>
+<td><a href="#isyraeth">Isyraeth</a></td>
+</tr>
+</tbody>
+</table></aside>
+
+<h1>Couronne Blanche</h1>
+<p>La cité d'<a href="#isyraeth">Isyraeth</a> se trouve juste aux pieds de la <strong>Couronne Blanche</strong>.</p></section><section id="p-basses-terres-de-l-ouest"><aside class="infobox"><strong>Basses Terres de l'Ouest</strong><table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Région</strong></td>
+<td>Ouest</td>
+</tr>
+<tr>
+<td><strong>Cité</strong></td>
+<td><a href="#xyra-nhaleth">Xyra'Nhaleth</a></td>
+</tr>
+</tbody>
+</table></aside>
+
+<h1>Basses Terres de l'Ouest</h1>
+<p>Partie de l'ancien continent inondée par les cataclysmes de <a href="#la-fracture">La Fracture</a>. De nombreuses ruines de villages et de villes gisent sous les eaux. Des âmes errantes s'y trouvent, et les <a href="#zhaeryn">Zhaeryn</a> peuvent communiquer avec elles.</p></section><section id="p-kynreth"><aside class="infobox"><strong>Kynreth</strong><table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Type</strong></td>
+<td>Continent (Nouveau Monde)</td>
+</tr>
+<tr>
+<td><strong>Ancien nom</strong></td>
+<td>Terres d'<a href="#edervill">Edervill</a></td>
+</tr>
+<tr>
+<td><strong>Cité centrale</strong></td>
+<td><a href="#elyndra">Elyndra</a></td>
+</tr>
+<tr>
+<td><strong>Né de</strong></td>
+<td><a href="#la-fracture">La Fracture</a></td>
+</tr>
+<tr>
+<td><strong>Âge</strong></td>
+<td>Plus de 1600 ans</td>
+</tr>
+</tbody>
+</table></aside>
+
+<h1>Kynreth</h1>
+<p><strong>Kynreth</strong> est le nom que les peuples ont donné au Nouveau Monde, afin de tourner la page sur le passé sombre qui a suivi <a href="#la-fracture">La Fracture</a>. Il ne reste qu'une petite superficie de l'ancien continent, mais la diversité des climats y est accablante.</p>
+<h2>Les régions</h2>
+<div class="compass"><span></span><span>Nord : froid<br>Yuln</span><span></span><span>Ouest : marais<br>Vroth</span><span><b>Elyndra</b></span><span>Est : forêts<br>Elyr</span><span></span><span>Sud : chaleur<br>Zhaarak</span><span></span></div>
+
+<table>
+<thead>
+<tr>
+<th>Direction</th>
+<th>Paysage</th>
+<th>Peuple</th>
+<th>Cité</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Nord</td>
+<td>Plaines et lacs gelés, montagnes glacées</td>
+<td><a href="#yulthir">Yulthir</a></td>
+<td><a href="#isyraeth">Isyraeth</a></td>
+</tr>
+<tr>
+<td>Sud</td>
+<td>Sécheresse, immenses crevasses</td>
+<td><a href="#kormeyr">Kôrmeyr</a></td>
+<td><a href="#kor-thyraem">Kôr'Thyraem</a></td>
+</tr>
+<tr>
+<td>Est</td>
+<td>Forêts denses, plantes géantes</td>
+<td><a href="#aelythra">Aelythra</a></td>
+<td><a href="#sylvael-theryn">Sylvael'Theryn</a>, <a href="#thaliel-theryn">Thaliel'Theryn</a></td>
+</tr>
+<tr>
+<td>Ouest</td>
+<td>Marais, très peu de lumière</td>
+<td><a href="#zhaeryn">Zhaeryn</a></td>
+<td><a href="#xyra-nhaleth">Xyra'Nhaleth</a></td>
+</tr>
+</tbody>
+</table>
+<p>Au-delà des quatre grandes cités, les conditions sont trop extrêmes pour être explorées.</p>
+<h2>Mystères</h2>
+<ul>
+<li>Qu'est devenu le reste du monde ? Personne de l'extérieur n'est entré en contact avec les habitants.</li>
+<li>Pourquoi <a href="#les-anciens-dieux">Les Anciens Dieux</a> ne communiquent-ils plus ?</li>
+</ul></section><section id="p-kor-thyraem"><aside class="infobox"><strong>Kôr'Thyraem</strong><table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Type</strong></td>
+<td>Cité mère</td>
+</tr>
+<tr>
+<td><strong>Peuple</strong></td>
+<td><a href="#kormeyr">Kôrmeyr</a></td>
+</tr>
+<tr>
+<td><strong>Région</strong></td>
+<td>Sud</td>
+</tr>
+<tr>
+<td><strong>Dirigeant</strong></td>
+<td>Kôrm-Thar</td>
+</tr>
+</tbody>
+</table></aside>
+
+<h1>Kôr'Thyraem</h1>
+<p>Cité d'une nation axée sur le militaire, dans une zone désertique au nord des <a href="#plateaux-brulants">Plateaux Brûlants</a>. Elle est éclairée et animée par les <a href="#cristaux-mauves">Cristaux mauves</a>.</p></section><section id="p-sylvael-theryn"><aside class="infobox"><strong>Sylvael'Theryn</strong><table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Type</strong></td>
+<td>Cité mère</td>
+</tr>
+<tr>
+<td><strong>Peuple</strong></td>
+<td><a href="#aelythra">Aelythra</a></td>
+</tr>
+<tr>
+<td><strong>Région</strong></td>
+<td>Est, baie de l'Aérolithe</td>
+</tr>
+<tr>
+<td><strong>Dirigeant</strong></td>
+<td>L'un des <a href="#aelythra">jumeaux souverains</a></td>
+</tr>
+</tbody>
+</table></aside>
+
+<h1>Sylvael'Theryn</h1>
+<p>L'une des deux cités mères des <a href="#aelythra">Aelythra</a>, près de la <a href="#baie-de-l-aerolithe">Baie de l'Aérolithe</a>. Un portail la relie à <a href="#thaliel-theryn">Thaliel'Theryn</a>.</p></section><section id="p-isyraeth"><aside class="infobox"><strong>Isyraeth</strong><table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Type</strong></td>
+<td>Cité mère</td>
+</tr>
+<tr>
+<td><strong>Peuple</strong></td>
+<td><a href="#yulthir">Yulthir</a></td>
+</tr>
+<tr>
+<td><strong>Région</strong></td>
+<td>Nord</td>
+</tr>
+<tr>
+<td><strong>Dirigeant</strong></td>
+<td>Non précisé</td>
+</tr>
+</tbody>
+</table></aside>
+
+<h1>Isyraeth</h1>
+<p>Aux pieds de la <a href="#couronne-blanche">Couronne Blanche</a>, la cité se caractérise par ses constructions gracieuses, ses pierres blanches et son <strong>Dôme de cristal</strong>.</p>
+<h2>Le Dôme de cristal</h2>
+<p>Sa construction a pris plusieurs siècles et sa structure est imprégnée de magie. Il permet aux érudits d'étudier les étoiles avec une vision augmentée, sans être perturbés.</p></section><section id="p-xyra-nhaleth"><aside class="infobox"><strong>Xyra'Nhaleth</strong><table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Type</strong></td>
+<td>Cité mère</td>
+</tr>
+<tr>
+<td><strong>Peuple</strong></td>
+<td><a href="#zhaeryn">Zhaeryn</a></td>
+</tr>
+<tr>
+<td><strong>Région</strong></td>
+<td>Extrême ouest</td>
+</tr>
+<tr>
+<td><strong>Dirigeant</strong></td>
+<td>Zhaer'Khal</td>
+</tr>
+</tbody>
+</table></aside>
+
+<h1>Xyra'Nhaleth</h1>
+<p>Située dans les <a href="#basses-terres-de-l-ouest">Basses Terres de l'Ouest</a>, brumeuse et couverte d'arbres tortueux. On y sème à outrance une plante aux magnifiques fleurs roses et oranges. Certains visiteurs en sont revenus transformés au niveau spirituel.</p></section><section id="p-thaliel-theryn"><aside class="infobox"><strong>Thaliel'Theryn</strong><table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Type</strong></td>
+<td>Cité mère</td>
+</tr>
+<tr>
+<td><strong>Peuple</strong></td>
+<td><a href="#aelythra">Aelythra</a></td>
+</tr>
+<tr>
+<td><strong>Région</strong></td>
+<td>Est, baie de l'Aérolithe</td>
+</tr>
+<tr>
+<td><strong>Dirigeant</strong></td>
+<td>L'un des <a href="#aelythra">jumeaux souverains</a></td>
+</tr>
+</tbody>
+</table></aside>
+
+<h1>Thaliel'Theryn</h1>
+<p>L'une des deux cités mères des <a href="#aelythra">Aelythra</a>, près de la <a href="#baie-de-l-aerolithe">Baie de l'Aérolithe</a>. Un portail la relie à <a href="#sylvael-theryn">Sylvael'Theryn</a>.</p></section><section id="p-bonus-raciaux"><h1>Bonus raciaux des Elyorims</h1>
+<h2>Traits communs</h2>
+<table>
+<thead>
+<tr>
+<th>Trait</th>
+<th>Effet</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Type de créature</td>
+<td>Humanoïde (Elyorim)</td>
+</tr>
+<tr>
+<td>Taille</td>
+<td>Moyenne</td>
+</tr>
+<tr>
+<td>Vitesse</td>
+<td>9 m</td>
+</tr>
+<tr>
+<td>Vision dans le noir</td>
+<td>18 m</td>
+</tr>
+<tr>
+<td>Méditation Elyorim</td>
+<td>Repos long terminé après 4 h de méditation consciente, en restant légèrement attentif</td>
+</tr>
+<tr>
+<td>Sens des Flux</td>
+<td>Maîtrise d'Arcane ou de Nature ; après avoir observé un effet magique pendant 1 round, connaît son énergie dominante sans jet</td>
+</tr>
+</tbody>
+</table>
+<h2>Traits par peuple</h2>
+<p><a href="#yulthir">Yulthir</a> · <a href="#zhaeryn">Zhaeryn</a> · <a href="#kormeyr">Kôrmeyr</a> · <a href="#aelythra">Aelythra</a></p></section><section id="p-aelythra"><aside class="infobox"><strong>Aelythra</strong><table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Région</strong></td>
+<td>Est</td>
+</tr>
+<tr>
+<td><strong>Énergies</strong></td>
+<td>Soin, radiance, force</td>
+</tr>
+<tr>
+<td><strong>Cités</strong></td>
+<td><a href="#sylvael-theryn">Sylvael'Theryn</a>, <a href="#thaliel-theryn">Thaliel'Theryn</a></td>
+</tr>
+<tr>
+<td><strong>Dirigeants</strong></td>
+<td>Des jumeaux</td>
+</tr>
+<tr>
+<td><strong>Entité</strong></td>
+<td><a href="#les-entites">Elyr</a></td>
+</tr>
+</tbody>
+</table></aside>
+
+<h1>✨ Aelythra</h1>
+<p>Peuple <a href="#elyorims">Elyorim</a>.</p>
+<h2>Apparence</h2>
+<p>Carrure fine et athlétique, oreilles pointues, cornes de cerf, souvent les cheveux bruns et les yeux d'un bleu intense.</p>
+<h2>Société</h2>
+<p>Ils ont deux cités mères, reliées par des portails qu'ils peuvent activer au besoin, et deux chefs : des jumeaux, le frère dans la cité du Sud et la sœur dans celle du Nord. Ils vénèrent <a href="#les-entites">Elyr</a> et accomplissent un rituel secret sur l'<a href="#ile-de-l-arbre-gris">Île de l'Arbre Gris</a>.</p>
+<h2>Arrivée à Elyndra</h2>
+<p><strong>La grande foire marchande et son banquet.</strong> Ils arrivent quand les provisions sont presque épuisées, avec fruits, légumes, plantes et élixirs. Le banquet est gratuit ; le reste de la nourriture et les soins sont payants.</p>
+<h2>Traits raciaux</h2>
+<ul>
+<li><strong>Résistance Luminale</strong> : résistance aux dégâts radiants.</li>
+<li><strong>Élan Vital</strong> (action bonus) : vous ou une créature à 9 m gagnez des PV temporaires : 1d6 (niv. 1), 2d6 (niv. 5), 3d6 (niv. 11), 4d6 (niv. 17) + bonus de maîtrise. Utilisations : bonus de maîtrise par repos long.</li>
+<li><strong>Présence Stabilisée</strong> : avantage aux sauvegardes contre les effets qui vous déplacent de force, vous mettent à terre ou vous entravent.</li>
+</ul></section><section id="p-zhaeryn"><aside class="infobox"><strong>Zhaeryn</strong><table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Région</strong></td>
+<td>Ouest</td>
+</tr>
+<tr>
+<td><strong>Énergies</strong></td>
+<td>Poison, acide, nécrotique</td>
+</tr>
+<tr>
+<td><strong>Cité</strong></td>
+<td><a href="#xyra-nhaleth">Xyra'Nhaleth</a></td>
+</tr>
+<tr>
+<td><strong>Cheffe</strong></td>
+<td>Zhaer'Khal</td>
+</tr>
+<tr>
+<td><strong>Entité</strong></td>
+<td><a href="#les-entites">Vroth</a></td>
+</tr>
+</tbody>
+</table></aside>
+
+<h1>☠️ Zhaeryn</h1>
+<p>Peuple <a href="#elyorims">Elyorim</a>.</p>
+<h2>Apparence</h2>
+<p>Oreilles pointues, cornes de bélier, cheveux et yeux le plus souvent noirs, teint pâle dû aux brumes et au couvert des arbres. Apparence frêle.</p>
+<h2>Société</h2>
+<p>Très spirituels, ils communiquent avec les âmes errantes des <a href="#basses-terres-de-l-ouest">Basses Terres de l'Ouest</a> et cherchent à comprendre l'ancien monde. Ils comptent de puissants guerriers et probablement les meilleurs assassins du royaume ; les poisons n'ont aucun secret pour eux.</p>
+<h2>Arrivée à Elyndra</h2>
+<p><strong>La célébration des défunts.</strong> Les habitants accueillent temporairement les âmes de leurs proches pour se souvenir et se reconnecter avec eux. Voir <a href="#les-anciens-dieux">Les Anciens Dieux</a>.</p>
+<h2>Traits raciaux</h2>
+<ul>
+<li><strong>Affinité de Décomposition</strong> : choisir poison, acide ou nécrotique à la création.</li>
+<li><strong>Résistance de Décomposition</strong> : résistance au type choisi.</li>
+<li><strong>Chair Altérée</strong> : avantage aux sauvegardes contre l'état Empoisonné.</li>
+<li><strong>Toxine Infiltrante</strong> (1 fois par tour, en infligeant des dégâts) : dégâts de poison supplémentaires égaux à 2 × le bonus de maîtrise ; CA de la cible réduite de 1d4 jusqu'à la fin de votre prochain tour, sans cumul. « Si une créature est déjà affectée par Corrosion Progressive, elle n'a aucun effet. » Utilisations : bonus de maîtrise par repos long.</li>
+<li><strong>Marche des Terres Mornes</strong> : ignore le terrain difficile des marais, de la végétation dense, des zones de décomposition et des fluides corrosifs.</li>
+</ul></section><section id="p-kormeyr"><aside class="infobox"><strong>Kôrmeyr</strong><table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Région</strong></td>
+<td>Sud</td>
+</tr>
+<tr>
+<td><strong>Énergies</strong></td>
+<td>Feu, foudre, tonnerre</td>
+</tr>
+<tr>
+<td><strong>Cité</strong></td>
+<td><a href="#kor-thyraem">Kôr'Thyraem</a></td>
+</tr>
+<tr>
+<td><strong>Chef</strong></td>
+<td>Kôrm-Thar</td>
+</tr>
+<tr>
+<td><strong>Entité</strong></td>
+<td><a href="#les-entites">Zhaarak</a></td>
+</tr>
+</tbody>
+</table></aside>
+
+<h1>🔥 Kôrmeyr</h1>
+<p>Peuple <a href="#elyorims">Elyorim</a>.</p>
+<h2>Apparence</h2>
+<p>Carrure plus robuste que les autres Elyorims, oreilles pointues, cornes de buffle, teint plus foncé que leurs confrères du nord.</p>
+<h2>Société</h2>
+<p>Tempérament impétueux, à l'image de leurs énergies. Nation militaire dirigée par un puissant chef de guerre, avec d'excellents soldats aux arts de combat manipulant la foudre, et une caste de moines : les <strong>Danseurs de Feu</strong>. Maîtres des <a href="#cristaux-mauves">Cristaux mauves</a>.</p>
+<h2>Arrivée à Elyndra</h2>
+<p><strong>Une fête mouvementée.</strong> Quelques jours avant leur départ, Kôrm-Thar organise un tournoi dans son arène personnelle. Tout habitant de Kynreth peut s'inscrire ; les risques sont très grands, les gains aussi.</p>
+<h2>Traits raciaux</h2>
+<ul>
+<li><strong>Affinité Ardente</strong> : choisir feu, foudre ou tonnerre à la création.</li>
+<li><strong>Résistance Élémentaire Ardente</strong> : résistance au type choisi.</li>
+<li><strong>Décharge Réactive</strong> (réaction, quand on vous touche au corps à corps) : 1d6 (niv. 1), 1d8 (niv. 5), 1d10 (niv. 11), 1d12 (niv. 17) + bonus de maîtrise. Utilisations : bonus de maîtrise par repos long.<ul>
+<li><em>Feu</em> : dégâts doublés.</li>
+<li><em>Foudre</em> : sauvegarde de Constitution DD 14 ou Étourdie jusqu'à la fin de son prochain tour.</li>
+<li><em>Tonnerre</em> : touche toutes les créatures adjacentes à la cible ; sauvegarde de Dextérité DD 14 ou poussée de 3 m.</li>
+</ul>
+</li>
+<li><strong>Manifestation Instable</strong> : un tour de magie offensif (magicien, ensorceleur ou clerc), re-thématisé selon l'affinité. Caractéristique : celle de votre classe, sinon Sagesse.</li>
+</ul></section><section id="p-elyorims"><aside class="infobox"><strong>Elyorims</strong><table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Origine</strong></td>
+<td>Elfes d'<a href="#edervill">Edervill</a></td>
+</tr>
+<tr>
+<td><strong>Type</strong></td>
+<td>Humanoïde</td>
+</tr>
+<tr>
+<td><strong>Taille</strong></td>
+<td>Moyenne</td>
+</tr>
+<tr>
+<td><strong>Vitesse</strong></td>
+<td>9 m</td>
+</tr>
+<tr>
+<td><strong>Vision dans le noir</strong></td>
+<td>18 m</td>
+</tr>
+<tr>
+<td><strong>Sous-races</strong></td>
+<td><a href="#yulthir">Yulthir</a>, <a href="#zhaeryn">Zhaeryn</a>, <a href="#kormeyr">Kôrmeyr</a>, <a href="#aelythra">Aelythra</a></td>
+</tr>
+</tbody>
+</table></aside>
+
+<h1>Elyorims</h1>
+<p>Nom désormais donné à la race des elfes, d'après le conseil qui a sauvé le continent. Malgré leur résistance aux énergies, ils ont subi des mutations physiques et mentales selon leur région. Tous ont les oreilles pointues et des cornes propres à leur peuple.</p>
+<table>
+<thead>
+<tr>
+<th>Peuple</th>
+<th>Région</th>
+<th>Cornes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="#yulthir">Yulthir</a></td>
+<td>Nord</td>
+<td>Légèrement spiralées</td>
+</tr>
+<tr>
+<td><a href="#zhaeryn">Zhaeryn</a></td>
+<td>Ouest</td>
+<td>De bélier</td>
+</tr>
+<tr>
+<td><a href="#kormeyr">Kôrmeyr</a></td>
+<td>Sud</td>
+<td>De buffle</td>
+</tr>
+<tr>
+<td><a href="#aelythra">Aelythra</a></td>
+<td>Est</td>
+<td>De cerf</td>
+</tr>
+</tbody>
+</table>
+<h2>Traits communs</h2>
+<p>Voir <a href="#bonus-raciaux">Bonus raciaux</a>.</p></section><section id="p-yulthir"><aside class="infobox"><strong>Yulthir</strong><table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Région</strong></td>
+<td>Nord</td>
+</tr>
+<tr>
+<td><strong>Énergies</strong></td>
+<td>Eau, froid, vent</td>
+</tr>
+<tr>
+<td><strong>Cité</strong></td>
+<td><a href="#isyraeth">Isyraeth</a></td>
+</tr>
+<tr>
+<td><strong>Entité</strong></td>
+<td><a href="#les-entites">Yuln</a></td>
+</tr>
+</tbody>
+</table></aside>
+
+<h1>❄️ Yulthir</h1>
+<p>Peuple <a href="#elyorims">Elyorim</a>.</p>
+<h2>Apparence</h2>
+<p>Oreilles pointues, cornes légèrement spiralées, cheveux souvent clairs, yeux dans les teintes de bleu, teint pâle beige et bleu clair.</p>
+<h2>Société</h2>
+<p>Passionnés de magie et d'astronomie, ils croient que les étoiles leur permettront un jour de rouvrir les ponts vers les autres plans d'existence, rompus depuis <a href="#la-fracture">La Fracture</a>. Héritiers de la soif de savoir elfique, des groupes arpentent <a href="#kynreth">Kynreth</a> pour tout répertorier. Ils achètent parfois des informations, mais font surtout confiance aux leurs.</p>
+<h2>Arrivée à Elyndra</h2>
+<p><strong>Le Grand Bal de Glace.</strong> La fête dure une semaine : ils illuminent le quartier nord puis préparent la grande soirée de danse dans leur salle de bal. Beaucoup rêvent de danser avec un noble de la cour glaciale.</p>
+<h2>Traits raciaux</h2>
+<ul>
+<li><strong>Affinité Boréale</strong> : froid.</li>
+<li><strong>Résistance Boréale</strong> : résistance aux dégâts de froid.</li>
+<li><strong>Adaptation Boréale</strong> : retenir son souffle pendant 1 heure.</li>
+<li><strong>Mobilité Fluide</strong> : aucune pénalité de déplacement sur la glace, la neige, l'eau peu profonde ou les surfaces glissantes.</li>
+<li><strong>Pas des Courants</strong> (action bonus, jusqu'à la fin du tour) : vitesse +9 m, pas d'attaques d'opportunité, la prochaine attaque touchée inflige des dégâts de froid supplémentaires : 1d6 (niv. 1), 1d8 (niv. 5), 1d10 (niv. 11), 1d12 (niv. 17). Utilisations : bonus de maîtrise par repos long.</li>
+</ul></section><section id="p-les-entites"><h1>Les Entités</h1>
+<p>Noms donnés aux puissances qui gouvernent les quatre groupes d'énergie. Personne ne les a vraiment vues : ces noms viennent du besoin des mortels de nommer les choses, et de quelques visions.</p>
+<h2>Yuln — Nord</h2>
+<p>Vent, eau, glace.</p>
+<h2>Zhaarak — Sud</h2>
+<p>Feu, foudre, tonnerre.</p>
+<h2>Elyr — Est</h2>
+<p>Soin, force, radiance. Les <a href="#aelythra">Aelythra</a> sont le seul peuple à avoir pleinement embrassé leur lien avec une entité : ils vénèrent Elyr, et certains disent l'avoir aperçu sous la forme d'un cervidé géant, traversant la forêt sans aucun bruit. Voir <a href="#ile-de-l-arbre-gris">Île de l'Arbre Gris</a>.</p>
+<h2>Vroth — Ouest</h2>
+<p>Acide, poison, nécrotique. Son influence marque les forêts à l'ouest d'<a href="#elyndra">Elyndra</a> : végétation malade et corruption (voir <a href="#session-0">Session 0</a>).</p></section><section id="p-les-anciens-dieux"><h1>Les Anciens Dieux</h1>
+<p>Certains les vénèrent encore, bien que la plupart des reliques et textes aient disparu pendant <a href="#la-fracture">La Fracture</a>. La foi s'est longtemps transmise oralement. Des objets divins ont récemment été redécouverts, et des croyants se remettent à écrire.</p>
+<p>La communication avec les dieux est quasi inexistante, et nul ne sait ce que deviennent les âmes après la mort.</p></section><section id="p-les-flux-energetiques"><h1>Les Flux énergétiques</h1>
+<p>L'énergie circule librement dans le monde par des canaux invisibles à l'œil nu. Les plus savants adeptes savent les voir, les comprendre et les manipuler.</p>
+<p>Depuis <a href="#la-fracture">La Fracture</a>, les flux sont regroupés en quatre ensembles :</p>
+<table>
+<thead>
+<tr>
+<th>Région</th>
+<th>Énergies</th>
+<th>Entité</th>
+<th>Peuple</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Nord</td>
+<td>Vent, eau, glace (froid)</td>
+<td><a href="#les-entites">Yuln</a></td>
+<td><a href="#yulthir">Yulthir</a></td>
+</tr>
+<tr>
+<td>Sud</td>
+<td>Feu, foudre, tonnerre</td>
+<td><a href="#les-entites">Zhaarak</a></td>
+<td><a href="#kormeyr">Kôrmeyr</a></td>
+</tr>
+<tr>
+<td>Est</td>
+<td>Soin, force, radiance</td>
+<td><a href="#les-entites">Elyr</a></td>
+<td><a href="#aelythra">Aelythra</a></td>
+</tr>
+<tr>
+<td>Ouest</td>
+<td>Acide, poison, nécrotique</td>
+<td><a href="#les-entites">Vroth</a></td>
+<td><a href="#zhaeryn">Zhaeryn</a></td>
+</tr>
+</tbody>
+</table>
+<h2>Les cycles</h2>
+<p>Chaque groupe alterne une phase <strong>forte</strong> d'exactement 3 mois et une phase <strong>faible</strong> de 9 mois. C'est en régulant ces cycles que les <a href="#elyorims">Elyorims</a> ont créé un climat viable.</p>
+<p>Des dérèglements provoquent parfois <a href="#les-failles-de-la-trame">Les Failles de la Trame</a>.</p></section><section id="p-cristaux-mauves"><h1>Cristaux mauves</h1>
+<p>Gros cristaux que les <a href="#kormeyr">Kôrmeyr</a> chargent avec la foudre des <a href="#plateaux-brulants">Plateaux Brûlants</a>. Ils servent à l'éclairage et à des technologies qu'on ne voit nulle part ailleurs. Loin du sud, ils se vident trop vite et doivent être rechargés sans cesse.</p></section><section id="p-les-failles-de-la-trame"><aside class="infobox"><strong>Failles de la Trame</strong><table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Type</strong></td>
+<td>Brèches énergétiques</td>
+</tr>
+<tr>
+<td><strong>Lieu</strong></td>
+<td>N'importe où</td>
+</tr>
+<tr>
+<td><strong>Résidu</strong></td>
+<td>Un cristal</td>
+</tr>
+</tbody>
+</table></aside>
+
+<h1>Les Failles de la Trame</h1>
+<p>Variations anarchiques de <a href="#les-flux-energetiques">l'énergie</a> qui ouvrent des brèches, en zone stable comme aux extrémités. L'énergie s'y exprime librement : créatures chaotiques, changements climatiques soudains.</p>
+<h2>Les refermer</h2>
+<p>Chaque faille semble avoir sa propre façon d'être détruite. <a href="#sirius">Sirius</a> avertit que certaines demandent réflexion, observation et compréhension, pas seulement le combat.</p>
+<h2>Les cristaux</h2>
+<p>La fermeture laisse toujours un cristal dont la composition dépend du type d'énergie. On s'en sert pour <strong>enchanter des objets</strong>. Leur commerce est très actif, et des guildes de chasseurs de failles naissent (et disparaissent) chaque jour.</p></section><section id="p-sylass-kaerth"><aside class="infobox"><strong>Sylass Kaerth</strong><table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Peuple</strong></td>
+<td>Elfe d'<a href="#edervill">Edervill</a></td>
+</tr>
+<tr>
+<td><strong>Œuvre</strong></td>
+<td><a href="#zhaer-thuum">Zhaer'thuum</a></td>
+</tr>
+<tr>
+<td><strong>Lié à</strong></td>
+<td><a href="#la-fracture">La Fracture</a></td>
+</tr>
+</tbody>
+</table></aside>
+
+<h1>Sylass Kaerth</h1>
+<p>Elfe d'<a href="#edervill">Edervill</a> qui voulut créer un objet capable de canaliser tous les types d'énergie, pour mieux comprendre leurs interactions. Après plusieurs années, il forgea <a href="#zhaer-thuum">Zhaer'thuum</a>.</p>
+<p>Voyant que sa création provoquait guerres, complots et assassinats, il décida de la détruire. Avec des compagnons de confiance, il la déroba dans son coffre-fort pendant que les autres faisaient diversion aux quatre coins de la cité, puis la ramena seul à son atelier. En la brisant, il déclencha <a href="#la-fracture">La Fracture</a>.</p></section><section id="p-chronologie"><h1>Chronologie</h1>
+<ol>
+<li>Âge d’Edervill : un grand continent en équilibre</li>
+<li>Sylass Kaerth forge Zhaer’thuum</li>
+<li>Guerres et complots pour la couronne</li>
+<li>La Fracture : la couronne est brisée</li>
+<li>Années de cataclysmes, survie dans les cavernes</li>
+<li>Formation du conseil des Elyorims</li>
+<li>Exploration des quatre extrémités</li>
+<li>Kynreth, plus de 1600 ans après la Fracture</li>
+<li>Session 0 : l’appel de Sirius</li>
+</ol>
+<p>Pages : <a href="#edervill">Edervill</a> · <a href="#sylass-kaerth">Sylass Kaerth</a> · <a href="#zhaer-thuum">Zhaer'thuum</a> · <a href="#la-fracture">La Fracture</a> · <a href="#elyorims">Elyorims</a> · <a href="#kynreth">Kynreth</a> · <a href="#session-0">Session 0</a></p></section><section id="p-edervill"><aside class="infobox"><strong>Edervill</strong><table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Type</strong></td>
+<td>Ancien continent</td>
+</tr>
+<tr>
+<td><strong>Époque</strong></td>
+<td>Avant <a href="#la-fracture">La Fracture</a></td>
+</tr>
+<tr>
+<td><strong>Peuples</strong></td>
+<td>Humains, elfes, nains, orcs, gobelins…</td>
+</tr>
+</tbody>
+</table></aside>
+
+<h1>Edervill</h1>
+<p>Avant <a href="#kynreth">Kynreth</a>, il y avait <strong>Edervill</strong> : un immense continent entouré d'îles, de baies, de fleuves et de glaciers, où tout formait une sorte d'équilibre. Les hommes cultivaient les terres et élevaient le bétail, les nains extrayaient des minerais exceptionnels, et les raids des orcs et des gobelins prévenaient indirectement la surpopulation.</p>
+<h2>Les elfes d'Edervill</h2>
+<p>Reconnus partout pour leurs connaissances arcaniques, ils vivaient dans de grandes tours alignées avec minutie, remplies de livres et de manuscrits. Ils répertoriaient et étudiaient tout, et se mêlaient peu aux autres peuples.</p>
+<p>Leur spécialité : <a href="#les-flux-energetiques">Les Flux énergétiques</a>. Les autres nations envoyaient des émissaires leur demander conseil. Leurs descendants sont les <a href="#elyorims">Elyorims</a>.</p></section><section id="p-zhaer-thuum"><aside class="infobox"><strong>Zhaer'thuum</strong><table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Type</strong></td>
+<td>Artefact : couronne sertie de pierres colorées</td>
+</tr>
+<tr>
+<td><strong>Créateur</strong></td>
+<td><a href="#sylass-kaerth">Sylass Kaerth</a></td>
+</tr>
+<tr>
+<td><strong>Matière</strong></td>
+<td>Alliage de plusieurs minéraux en proportions précises</td>
+</tr>
+<tr>
+<td><strong>État</strong></td>
+<td>Brisée</td>
+</tr>
+</tbody>
+</table></aside>
+
+<h1>Zhaer'thuum, la couronne de Kaerth</h1>
+<p>La magie elfique était limitée : manipuler plus de deux types d'énergie à la fois était difficile. La couronne permettait à son porteur d'en utiliser plusieurs sans qu'ils entrent en conflit, ouvrant des milliers de combinaisons.</p>
+<p>Un tel pouvoir attira la convoitise de nombreux peuples. Sa destruction par son créateur provoqua <a href="#la-fracture">La Fracture</a>.</p></section><section id="p-la-fracture"><aside class="infobox"><strong>La Fracture</strong><table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Type</strong></td>
+<td>Cataclysme</td>
+</tr>
+<tr>
+<td><strong>Date</strong></td>
+<td>Il y a plus de 1600 ans</td>
+</tr>
+<tr>
+<td><strong>Cause</strong></td>
+<td>Destruction de <a href="#zhaer-thuum">Zhaer'thuum</a></td>
+</tr>
+<tr>
+<td><strong>Épicentre</strong></td>
+<td><a href="#elyndra">Elyndra</a></td>
+</tr>
+</tbody>
+</table></aside>
+
+<h1>La Fracture</h1>
+<h2>La nuit de la catastrophe</h2>
+<p>Par une nuit fraîche où la neige commençait à tomber, <a href="#sylass-kaerth">Sylass Kaerth</a> tenta de briser sa couronne. Le joyau se fissura et libéra toute l'énergie en une fraction de seconde. L'onde de choc détruisit une grande partie des villes et villages et tua une grande partie de la population. Un cratère de plus de 5 kilomètres remplaça la cité.</p>
+<h2>Les années sombres</h2>
+<p>Tempêtes, ouragans, raz-de-marée, éruptions, maladies et conditions extrêmes frappèrent le continent. Les peuples mirent leurs conflits de côté. Quelques années plus tard, les colonies encore debout se comptaient sur les doigts des deux mains, souvent dans des cavernes.</p>
+<p>L'énergie du monde était déréglée : certains développaient d'étranges symptômes, parfois mortels. Seuls les elfes semblaient résister.</p>
+<h2>La réponse</h2>
+<p>Un conseil elfique, le <strong>conseil des Elyorims</strong>, comprit que les symptômes et le climat empiraient vers les extrémités du continent, et que la zone la plus stable était près de l'épicentre. Il se sépara en quatre groupes pour explorer les quatre extrémités. Voir <a href="#elyorims">Elyorims</a>.</p></section></main>
+<script>
+const S=[...document.querySelectorAll('section')];
+function show(){const s=document.getElementById('p-'+location.hash.slice(1))||document.getElementById('p-accueil');S.forEach(x=>x.classList.toggle('on',x===s));scrollTo(0,0)}
+addEventListener('hashchange',show);show();
+const n=t=>t.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+q.oninput=()=>{const v=n(q.value);document.querySelectorAll('nav details a').forEach(a=>{const s=document.getElementById('p-'+a.hash.slice(1));a.style.display=n(s.textContent).includes(v)?'':'none'})};
+</script>
+</body>
+</html>
